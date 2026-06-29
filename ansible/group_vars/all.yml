@@ -1,0 +1,10 @@
+db_name: observability_db
+db_user: obsuser
+db_password: obspassword
+db_root_password: rootpassword
+
+app_user: deploy
+node_version: "20"
+
+backend_port: 5000
+frontend_port: 3000

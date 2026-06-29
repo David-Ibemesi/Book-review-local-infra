@@ -1,0 +1,17 @@
+- name: Provision database VM
+  hosts: db
+  become: yes
+  roles:
+    - db
+
+- name: Provision backend VM
+  hosts: backend
+  become: yes
+  roles:
+    - backend
+
+- name: Provision frontend VM
+  hosts: frontend
+  become: yes
+  roles:
+    - frontend
